@@ -1,0 +1,1034 @@
+{
+ "total": 2000,
+ "jobPostings": [
+  {
+   "title": "Sr. Engineer, Application Development 4B",
+   "externalPath": "/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Sr-Engineer--Application-Development-4B_JR10038639",
+   "locationsText": "1401-GIPL: Prestige Technology Park IV, Bangalore",
+   "postedOn": "Posted Today",
+   "bulletFields": [
+    "JR10038639"
+   ]
+  },
+  {
+   "title": "Lead Data Engineer 4C",
+   "externalPath": "/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Lead-Data-Engineer-4C_JR10041335",
+   "locationsText": "1401-GIPL: Prestige Technology Park IV, Bangalore",
+   "postedOn": "Posted Today",
+   "bulletFields": [
+    "JR10041335"
+   ]
+  },
+  {
+   "title": "Sr. Associate - F&A - I2C 5B",
+   "externalPath": "/job/6102-G-Romania-UBC-5-Lazar-street-Iasi-Romania/Sr-Associate---F-A---I2C-5B_JR10041334",
+   "locationsText": "6102-G Romania: UBC 5, Lazar street, Iasi, Romania",
+   "postedOn": "Posted Today",
+   "bulletFields": [
+    "JR10041334"
+   ]
+  }
+ ],
+ "facets": [
+  {
+   "facetParameter": "jobFamilyGroup",
+   "descriptor": "Job Category",
+   "values": [
+    {
+     "descriptor": "Digital Operations",
+     "id": "faddece16d451000bc3f2f7cb9230000",
+     "count": 1086
+    },
+    {
+     "descriptor": "Data and Analytics",
+     "id": "daf90736dc651000bc3dcc711fdb0000",
+     "count": 387
+    },
+    {
+     "descriptor": "Technology Solutions and Services",
+     "id": "faddece16d451000bc553ead44380000",
+     "count": 342
+    },
+    {
+     "descriptor": "Applied Advisory 2",
+     "id": "faddece16d451000bc3cd837ebea0000",
+     "count": 81
+    },
+    {
+     "descriptor": "Sales and Growth Enablement",
+     "id": "faddece16d451000bc56524e402b0000",
+     "count": 59
+    },
+    {
+     "descriptor": "Finance",
+     "id": "faddece16d451000bc54f1b825180000",
+     "count": 21
+    },
+    {
+     "descriptor": "Program Management",
+     "id": "faddece16d451000bc3e66ead7570000",
+     "count": 19
+    },
+    {
+     "descriptor": "Applied Advisory 3",
+     "id": "faddece16d451000bc3db7e95ac60000",
+     "count": 18
+    },
+    {
+     "descriptor": "Practice",
+     "id": "faddece16d451000bc3e65b6ad990000",
+     "count": 17
+    },
+    {
+     "descriptor": "Intern Talent Pool",
+     "id": "faddece16d451000bc3e7b5efee70000",
+     "count": 17
+    },
+    {
+     "descriptor": "Solutioning",
+     "id": "faddece16d451000bc3d339e29a40000",
+     "count": 13
+    },
+    {
+     "descriptor": "Lean Digital Transformation (LDT)",
+     "id": "faddece16d451000bc55dcf6059f0000",
+     "count": 13
+    },
+    {
+     "descriptor": "Applied Advisory 1",
+     "id": "faddece16d451000bc56404039bc0000",
+     "count": 11
+    },
+    {
+     "descriptor": "Human Resource",
+     "id": "faddece16d451000bc560ee8ccb00000",
+     "count": 10
+    },
+    {
+     "descriptor": "Marketing & Communications",
+     "id": "faddece16d451000bc56339cf1ab0000",
+     "count": 8
+    },
+    {
+     "descriptor": "Design and Experience",
+     "id": "faddece16d451000bc55edd235250000",
+     "count": 8
+    },
+    {
+     "descriptor": "Talent Supply Chain",
+     "id": "faddece16d451000bc3f1fdb7b650000",
+     "count": 6
+    },
+    {
+     "descriptor": "Enterprise Procurement",
+     "id": "faddece16d451000bc3ec432877b0000",
+     "count": 6
+    },
+    {
+     "descriptor": "Data and AI",
+     "id": "b63d03b932481001115f9de71f330000",
+     "count": 5
+    },
+    {
+     "descriptor": "Contingent Workforce",
+     "id": "faddece16d451000bc3f4185fbf80000",
+     "count": 4
+    },
+    {
+     "descriptor": "Enterprise Legal",
+     "id": "faddece16d451000bc560be69d6d0000",
+     "count": 3
+    },
+    {
+     "descriptor": "Agentic Operations",
+     "id": "f7962cf9c5921001eec74994e9a60000",
+     "count": 3
+    },
+    {
+     "descriptor": "InfoSec",
+     "id": "faddece16d451000bc3ccd65b19f0000",
+     "count": 2
+    },
+    {
+     "descriptor": "Global Mobility",
+     "id": "faddece16d451000bc3ecfa03a8e0000",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "facetParameter": "workerSubType",
+   "descriptor": "Job Type",
+   "values": [
+    {
+     "descriptor": "Regular",
+     "id": "faddece16d451000bc79f2f86f780000",
+     "count": 2086
+    },
+    {
+     "descriptor": "Fixed Term (Fixed Term)",
+     "id": "faddece16d451000bc79f392502c0000",
+     "count": 34
+    },
+    {
+     "descriptor": "Intern (Fixed Term) (Trainee)",
+     "id": "faddece16d451000bc79f25eb3a40000",
+     "count": 12
+    },
+    {
+     "descriptor": "Industrial Intern (Fixed Term) (Trainee)",
+     "id": "faddece16d451000bc79f4c6062d0000",
+     "count": 4
+    },
+    {
+     "descriptor": "PM Intern (Fixed Term)",
+     "id": "faddece16d451000bc79f42c3a7c0000",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "facetParameter": "timeType",
+   "descriptor": "Time Type",
+   "values": [
+    {
+     "descriptor": "Full time",
+     "id": "b2d4bf33c6c710016e205ae736c20000",
+     "count": 2132
+    },
+    {
+     "descriptor": "Part time",
+     "id": "b2d4bf33c6c710016e205a4d80380000",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "facetParameter": "locationMainGroup",
+   "values": [
+    {
+     "facetParameter": "locations",
+     "descriptor": "Locations",
+     "values": [
+      {
+       "descriptor": "1102-G-Dalian: SW Park, Dalian",
+       "id": "faddece16d451000bf3d18afdff80000",
+       "count": 32
+      },
+      {
+       "descriptor": "1110-G-Beijing: Bldg 8, Haidian District, Beijing",
+       "id": "faddece16d451000bf3fa2bc3a730000",
+       "count": 1
+      },
+      {
+       "descriptor": "1113-G Shanghai: Xinyang Road, Lin-Gang, Shanghai",
+       "id": "faddece16d451000bf3310c5fa060000",
+       "count": 2
+      },
+      {
+       "descriptor": "1302-HS HK: 39/F Gloucester Tower, Hong Kong",
+       "id": "faddece16d451000bf38b176d0d00000",
+       "count": 1
+      },
+      {
+       "descriptor": "1401-G-India: 14-45, Uppal, STPI, Hyderabad",
+       "id": "faddece16d451000bf3a693d530e0000",
+       "count": 66
+      },
+      {
+       "descriptor": "1401-G-India: 14-45, Uppal L&R, STPI, Hyderabad",
+       "id": "faddece16d451000bf3431453ec10000",
+       "count": 19
+      },
+      {
+       "descriptor": "1401-G-India: 1-6 FL, Surya Park, STPI, Bangalore",
+       "id": "faddece16d451000bf3f6b6fd3460000",
+       "count": 23
+      },
+      {
+       "descriptor": "1401-G-India: 1st floor Nyati tech park, Pune",
+       "id": "faddece16d451000bf3a7414fa770000",
+       "count": 35
+      },
+      {
+       "descriptor": "1401-G-India: 2-3 FL, 22A, STPI, Gurgaon",
+       "id": "faddece16d451000bf355dde36f70000",
+       "count": 28
+      },
+      {
+       "descriptor": "1401-G-India: 2FL, 14-46, Phoenix Tower, Uppal, Hyderabad",
+       "id": "faddece16d451000bf39921bee4a0000",
+       "count": 4
+      },
+      {
+       "descriptor": "1401-G-India: 5A, FF, Pritech Park Tower-5, Bangalore",
+       "id": "faddece16d451000bf39602074150000",
+       "count": 1
+      },
+      {
+       "descriptor": "1401-G-India: 7th fl, Raiaskaran Tech Park, Sakinaka, Mumbai",
+       "id": "faddece16d451000bf38ec7a7f2e0000",
+       "count": 33
+      },
+      {
+       "descriptor": "1401-G-India: D-4, Sec 59, Noida",
+       "id": "faddece16d451000bf37ad3571790000",
+       "count": 4
+      },
+      {
+       "descriptor": "1401-G-India: DLF Commercial Building 3, Phase V, Gurugram",
+       "id": "03c53440f02d1000c3514fefac9c0000",
+       "count": 36
+      },
+      {
+       "descriptor": "1401-G-India: DSL Abacus IT Park, Uppal, Hyderabad",
+       "id": "faddece16d451000bf32ffeb20950000",
+       "count": 14
+      },
+      {
+       "descriptor": "1401-G-India: E-145/146, Sitapura, STPI, Jaipur",
+       "id": "faddece16d451000bf33e08c2fb50000",
+       "count": 39
+      },
+      {
+       "descriptor": "1401-G-India: E-145/146, Tower 2, Sitapura, STPI, Jaipur",
+       "id": "faddece16d451000bf3f64d149160000",
+       "count": 2
+      },
+      {
+       "descriptor": "1401-G-India: ELCOT IT Bldg, ELCOT SEZ, Madurai,TN",
+       "id": "faddece16d451000bf34a6b79be40000",
+       "count": 1
+      },
+      {
+       "descriptor": "1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad",
+       "id": "faddece16d451000bf3be21bae0f0000",
+       "count": 206
+      },
+      {
+       "descriptor": "1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon",
+       "id": "faddece16d451000bf3887e2c7e10000",
+       "count": 53
+      },
+      {
+       "descriptor": "1401-G-India : GF/11, Pritech Park, Bangalore",
+       "id": "faddece16d451000bf32840a7aae0000",
+       "count": 29
+      },
+      {
+       "descriptor": "1401-G-India: GF-12A,Prakashdeep Building , New Delhi",
+       "id": "faddece16d451000bf3e0fde5af30000",
+       "count": 1
+      },
+      {
+       "descriptor": "1401-G-India: Godrej Genesis, 13 Flr, Kolkata, WB",
+       "id": "faddece16d451000bf33c60d6da10000",
+       "count": 9
+      },
+      {
+       "descriptor": "1401-G-India: Godrej Genesis, 17 Flr, Kolkata, WB",
+       "id": "faddece16d451000bf37890590770000",
+       "count": 8
+      },
+      {
+       "descriptor": "1401-G-India: Imagine Tech Park, Plot no 6,Kolkata",
+       "id": "faddece16d451000bf3c9d4601010000",
+       "count": 29
+      },
+      {
+       "descriptor": "1401-G-India: Indiabulls Mega Mall, Jodhpur, RJ",
+       "id": "faddece16d451000bf3c80f8daeb0000",
+       "count": 15
+      },
+      {
+       "descriptor": "1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, Gurgaon",
+       "id": "faddece16d451000bf374df10fa90000",
+       "count": 97
+      },
+      {
+       "descriptor": "1401-G-India: ISD Phase V, Sector 53, Gurugram, HR",
+       "id": "faddece16d451000bf3cf52b8c630000",
+       "count": 10
+      },
+      {
+       "descriptor": "1401-G-India: ITES SEZ Building No. 7, Sector-135 Noida",
+       "id": "faddece16d451000bf3f05bfd76c0000",
+       "count": 20
+      },
+      {
+       "descriptor": "1401-G-India: JLN Marg, STPI, Jaipur",
+       "id": "faddece16d451000bf35c44819a90000",
+       "count": 11
+      },
+      {
+       "descriptor": "1401-G-India: Pegasus 2, Plot A 8A, Noida, UP",
+       "id": "faddece16d451000bf32ecada1f70000",
+       "count": 51
+      },
+      {
+       "descriptor": "1401-G-India: Ph V,  STPI, Gurgaon",
+       "id": "faddece16d451000bf3d1bb2afcf0000",
+       "count": 39
+      },
+      {
+       "descriptor": "1401-G-India:Pritech Park, Sy No.51 to 64/4,hobli, Bangalore",
+       "id": "faddece16d451000bf335d4335830000",
+       "count": 1
+      },
+      {
+       "descriptor": "1401-G-India : Pritech Park 4 F, SEZ-II, Bangalore",
+       "id": "faddece16d451000bf4036b599930000",
+       "count": 4
+      },
+      {
+       "descriptor": "1401-G-India: RIICO Heavy Industrial Area, Jodhpur",
+       "id": "faddece16d451000bf4051c2f2080000",
+       "count": 1
+      },
+      {
+       "descriptor": "1401-G-India: RMZ One Paramount, Porur, Chennai",
+       "id": "faddece16d451000bf3abce51e850000",
+       "count": 12
+      },
+      {
+       "descriptor": "1401-G-India: Stellar, STPI, Noida",
+       "id": "faddece16d451000bf3c88cb990f0000",
+       "count": 132
+      },
+      {
+       "descriptor": "1401-G-India:Tower A,TRIL Commercial Center,Sec-72, Gurugram",
+       "id": "faddece16d451000bf3f280526670000",
+       "count": 1
+      },
+      {
+       "descriptor": "1401-G-India: Unitech, Tower 8, SEZ Unit-I, Noida",
+       "id": "faddece16d451000bf3654f2ad0c0000",
+       "count": 13
+      },
+      {
+       "descriptor": "1401-G-India: Unitech, Tower 8, SEZ Unit-II, Noida",
+       "id": "faddece16d451000bf34b35eae2a0000",
+       "count": 11
+      },
+      {
+       "descriptor": "1401-GIPL: 301, Silver Metropolis, 3Fl, Mumbai",
+       "id": "faddece16d451000bf324de9696b0000",
+       "count": 3
+      },
+      {
+       "descriptor": "1401-GIPL:Assotech Business Cresterra,Plot 22,Sec 135 Noida",
+       "id": "faddece16d451000bf33b19980d10000",
+       "count": 21
+      },
+      {
+       "descriptor": "1401-GIPL: Candor, Tower 8, 9th Floor, Sector 48, Gurugram",
+       "id": "8973b3e0654c10014d6873275cc90000",
+       "count": 1
+      },
+      {
+       "descriptor": "1401-GIPL: Carnival Technopark, 3rd Flr,Trivandrum",
+       "id": "76b02f08dd1310016d6b19dc61be0000",
+       "count": 5
+      },
+      {
+       "descriptor": "1401-GIPL: D-9, 13th Floor, Gala Empire, Ahmedabad",
+       "id": "faddece16d451000bf3f686e641b0000",
+       "count": 2
+      },
+      {
+       "descriptor": "1401-GIPL: EFZ, Kharadi Knowledge Park, Pune",
+       "id": "faddece16d451000bf369b6d5a040000",
+       "count": 14
+      },
+      {
+       "descriptor": "1401-GIPL: EFZ,Wing-4 Kharadi Knowledge Park, Pune",
+       "id": "b1404e288dc710016d1fa215ea6c0000",
+       "count": 9
+      },
+      {
+       "descriptor": "1401-GIPL: Prestige Technology Park IV, Bangalore",
+       "id": "faddece16d451000bf3d37688ca50000",
+       "count": 199
+      },
+      {
+       "descriptor": "1401-GIPL: The Square, 4th Floor, Andheri East, Mumbai",
+       "id": "bd9ea76bd64b1000aeebe6bd05340000",
+       "count": 5
+      },
+      {
+       "descriptor": "1401-GIPL: Unit No. 1901, Cignus, Powai, Mumbai",
+       "id": "faddece16d451000bf34357c70cf0000",
+       "count": 3
+      },
+      {
+       "descriptor": "1401-NGEN STPI G-India: FF, 22A, Gurgaon",
+       "id": "faddece16d451000bf325822da9e0000",
+       "count": 3
+      },
+      {
+       "descriptor": "1410-GMS Ind: Ph V,  Gurgaon",
+       "id": "faddece16d451000bf35cc1cab040000",
+       "count": 2
+      },
+      {
+       "descriptor": "1410-GMS India: Budapest, Hungary",
+       "id": "faddece16d451000bf4024ae49c10000",
+       "count": 1
+      },
+      {
+       "descriptor": "1415-G-ENTERPRISE RISK CONSULTING: FF, 22B, Gurgaon",
+       "id": "faddece16d451000bf33829b1d660000",
+       "count": 27
+      },
+      {
+       "descriptor": "1415-GERC: ISD Phase V, Sector 53, Gurugram, HR",
+       "id": "faddece16d451000bf3213942aad0000",
+       "count": 1
+      },
+      {
+       "descriptor": "1415-GERC: Prestige Technology Park IV, Bangalore",
+       "id": "faddece16d451000bf382b1b6ada0000",
+       "count": 11
+      },
+      {
+       "descriptor": "1415-GERC:Tower A, Peninsula Business Park, Mumbai",
+       "id": "faddece16d451000bf3c2a51e8520000",
+       "count": 7
+      },
+      {
+       "descriptor": "1415-G ERC: Uppal, Habsiguda, Hyderabad, Telangana",
+       "id": "faddece16d451000bf3799e932a70000",
+       "count": 4
+      },
+      {
+       "descriptor": "1501-G-JP KK: Toyosu Urban Point Bldg, Tokyo, JP",
+       "id": "faddece16d451000bf36302fe2c80000",
+       "count": 1
+      },
+      {
+       "descriptor": "1702-HS Malaysia: 2nd floor, quill 9, Petaling Jaya",
+       "id": "faddece16d451000bf35b66749060000",
+       "count": 14
+      },
+      {
+       "descriptor": "1702-HS Malaysia: Petaling Jaya",
+       "id": "faddece16d451000bf3cf229d1080000",
+       "count": 1
+      },
+      {
+       "descriptor": "1702-HS Malaysia: Sunway Geo Tower Jalan, Selangor, Malaysia",
+       "id": "faddece16d451000bf3bb0c35a620000",
+       "count": 5
+      },
+      {
+       "descriptor": "1901-G-Php: 10th Floor, Corporate Tower, Cebu, PH",
+       "id": "faddece16d451000bf3753f59d170000",
+       "count": 1
+      },
+      {
+       "descriptor": "1901-G-Php: 16th Flr, Skyrise 4B, Cebu IT Park, PH",
+       "id": "faddece16d451000bf37231e86bf0000",
+       "count": 1
+      },
+      {
+       "descriptor": "1901-G-Php: Balanga, Bataan Philippines",
+       "id": "faddece16d451000bf34cddd3a060000",
+       "count": 1
+      },
+      {
+       "descriptor": "1901-G-Php: Cyberpob, Quezon, Philippines",
+       "id": "faddece16d451000bf326e6433e20000",
+       "count": 11
+      },
+      {
+       "descriptor": "1901-G-Php: G/F 5132 Bld, Alabang, Philippines",
+       "id": "faddece16d451000bf3a58f726c30000",
+       "count": 18
+      },
+      {
+       "descriptor": "1901-G-Php: Ihub, Alabang, Philippines",
+       "id": "faddece16d451000bf36484808ca0000",
+       "count": 11
+      },
+      {
+       "descriptor": "1901-G-Php: Plaza, Alabang, Philippines",
+       "id": "faddece16d451000bf3ad29052c10000",
+       "count": 4
+      },
+      {
+       "descriptor": "1901-G-Php: Vector 2, Alabang, Philippines",
+       "id": "faddece16d451000bf3964593a220000",
+       "count": 3
+      },
+      {
+       "descriptor": "2002-Genpact Consulting (Sing.) Pte: Singapore",
+       "id": "faddece16d451000bf39d9d459450000",
+       "count": 4
+      },
+      {
+       "descriptor": "2102-GCS-Thailand:\u00a02 Silom Edge, 12th Floor, Bangkok",
+       "id": "07e5f33e07fa100c22bab155d0050000",
+       "count": 3
+      },
+      {
+       "descriptor": "2102-GCS-Thailand: Level 32 & 33, Wattana, Bangkok",
+       "id": "faddece16d451000bf3da0182a5d0000",
+       "count": 1
+      },
+      {
+       "descriptor": "2201-G DS Israel: Beit Shoham, Netanya, Israel",
+       "id": "faddece16d451000bf36350197990000",
+       "count": 2
+      },
+      {
+       "descriptor": "2401-Genpact Egypt LLC: 44 Tesseen,City Centre,Cairo",
+       "id": "faddece16d451000bf3d514dfada0000",
+       "count": 4
+      },
+      {
+       "descriptor": "3201-HS Canada: Alberta WFH - Virtual, CA",
+       "id": "faddece16d451000bf3805bedd080000",
+       "count": 5
+      },
+      {
+       "descriptor": "3201-HS Canada: Ontario WFH - Virtual, CA",
+       "id": "faddece16d451000bf39dd702d3d0000",
+       "count": 1
+      },
+      {
+       "descriptor": "3201-HS Canada: Upper Water St, Nova Scotia, CA",
+       "id": "faddece16d451000bf39433f8c4f0000",
+       "count": 1
+      },
+      {
+       "descriptor": "3301-EDM S de RL de CV: Guadalajara, Zapopan, Jalisco,MX",
+       "id": "faddece16d451000bf3e606a6a5b0000",
+       "count": 11
+      },
+      {
+       "descriptor": "3301-EDM S de RL de CV:San Pedro , Nuevo Leon, Mexico",
+       "id": "faddece16d451000bf3984d986ea0000",
+       "count": 13
+      },
+      {
+       "descriptor": "3401-G LLC-CTK: 521 Fifth Avenue, New York, US",
+       "id": "faddece16d451000bf34ae8cda780000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-Genpact LLC: 1 Beacon St, Boston, MA",
+       "id": "faddece16d451000bf3eb82ead190000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-Genpact LLC: Arizona WFH - Virtual, US",
+       "id": "faddece16d451000bf368b2a0be60000",
+       "count": 3
+      },
+      {
+       "descriptor": "3409-Genpact LLC: California WFH - Virtual, US",
+       "id": "faddece16d451000bf3f095cb2ec0000",
+       "count": 4
+      },
+      {
+       "descriptor": "3409-Genpact LLC: Colorado WFH - Virtual, US",
+       "id": "faddece16d451000bf371a10784e0000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-Genpact LLC: Connecticut WFH - Virtual, US",
+       "id": "faddece16d451000bf32bb5c8a950000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-Genpact LLC: Florida WFH - Virtual, US",
+       "id": "faddece16d451000bf3add6cd2b40000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-Genpact LLC: Georgia WFH - Virtual, US",
+       "id": "faddece16d451000bf3bfbfc2f610000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-Genpact LLC: Illinois WFH - Virtual, US",
+       "id": "faddece16d451000bf32a6ec885e0000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-Genpact LLC: Ohio WFH - Virtual, US",
+       "id": "faddece16d451000bf3e2c1c83c20000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-Genpact LLC: Texas WFH - Virtual, US",
+       "id": "faddece16d451000bf397702d9630000",
+       "count": 2
+      },
+      {
+       "descriptor": "3409-Genpact LLC: Washington WFH - Virtual, US",
+       "id": "faddece16d451000bf3a6c41cde70000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-GLLC: 1155 Perimeter Center West, Atlanta, GA",
+       "id": "faddece16d451000bf364c823ca60000",
+       "count": 14
+      },
+      {
+       "descriptor": "3409-G-LLC: 14th Flr, 521 Fifth Avenue, New York",
+       "id": "faddece16d451000bf3f2b0778320000",
+       "count": 32
+      },
+      {
+       "descriptor": "3409-G LLC: 233 North Michigan Ave, Chicago, IL",
+       "id": "faddece16d451000bf3fefbef1cc0000",
+       "count": 5
+      },
+      {
+       "descriptor": "3409-G-LLC: 5515 PC Circle, Dublin, OH (Virtual)",
+       "id": "faddece16d451000bf3efe88a2e50000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-G-LLC: 6500 Chase Oaks Blvd, Plano, TX US",
+       "id": "b1404e288dc71000db466c1c0b560000",
+       "count": 5
+      },
+      {
+       "descriptor": "3409-G-LLC: C/O DataBank, 400S. Akard, Dallas, TX",
+       "id": "faddece16d451000bf34e4bdbb830000",
+       "count": 4
+      },
+      {
+       "descriptor": "3409-G-LLC: Danville",
+       "id": "faddece16d451000bf3c8f6b47bb0000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-G-LLC: Milwaukee County Research,Wauwatosa,WI (Virtual)",
+       "id": "faddece16d451000bf3ff35b39790000",
+       "count": 4
+      },
+      {
+       "descriptor": "3409-G-LLC: NE 11th Street, Bentonville, Arkansas, 72712",
+       "id": "faddece16d451000bf3badc1696a0000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-G LLC: New Jersey Virtual",
+       "id": "faddece16d451000bf36ca749a190000",
+       "count": 5
+      },
+      {
+       "descriptor": "3409-G LLC: New York City",
+       "id": "faddece16d451000bf3d893c40450000",
+       "count": 14
+      },
+      {
+       "descriptor": "3409-G LLC: North Carolina WFH - Virtual, US",
+       "id": "faddece16d451000bf3a3e79c31a0000",
+       "count": 2
+      },
+      {
+       "descriptor": "3409-GLLC: Rhode Island WFH - Virtual, US",
+       "id": "faddece16d451000bf3a6504be300000",
+       "count": 2
+      },
+      {
+       "descriptor": "3409-GLLC: Sandy Springs, Atlanta, Georgia",
+       "id": "faddece16d451000bf3c183e889a0000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-G-LLC: South Dakota WFH - Virtual, US",
+       "id": "faddece16d451000bf3d268995c40000",
+       "count": 1
+      },
+      {
+       "descriptor": "3409-GLLC: Town Sq. Alpharetta GA - Client Office",
+       "id": "faddece16d451000bf380186e51b0000",
+       "count": 4
+      },
+      {
+       "descriptor": "3409-G-LLC: Wilkes-Barre, USA",
+       "id": "faddece16d451000bf3e6da3eb270000",
+       "count": 2
+      },
+      {
+       "descriptor": "3433-GUSS, LLC: 6500 Chase Oaks Blvd, Plano, TX US",
+       "id": "9962df797be310097f6679aa266e0000",
+       "count": 1
+      },
+      {
+       "descriptor": "3433-GUSS LLC: Georgia WFH - Virtual, US",
+       "id": "faddece16d451000bf3ed93d44890000",
+       "count": 3
+      },
+      {
+       "descriptor": "3436-BRIGHTCLAIM LLC: Texas WFH - Virtual, US",
+       "id": "faddece16d451000bf351021f0240000",
+       "count": 1
+      },
+      {
+       "descriptor": "3452-Rightpoint-Con-LLC : North Wacker Dr, Chicago, Illinois",
+       "id": "faddece16d451000bf3e8f4e66d00000",
+       "count": 3
+      },
+      {
+       "descriptor": "3502-G-Guatemala Inter: Ave. Petapa 40-35 Zona 12",
+       "id": "faddece16d451000bf3e817af05a0000",
+       "count": 6
+      },
+      {
+       "descriptor": "3601-G-Outsourcing Ser CostaRica S de RL:Ultra park San Jose",
+       "id": "faddece16d451000bf3c852fd13b0000",
+       "count": 8
+      },
+      {
+       "descriptor": "4101-G-Brazil: 1416 Bairro Savassi, Belo Horizonte, Brazil",
+       "id": "17e24f0184b51001b0e0d9473eef0000",
+       "count": 3
+      },
+      {
+       "descriptor": "4101-G-Brazil: Avenida Cesario Alvim, Uberlandia, Brazil",
+       "id": "faddece16d451000bf3aaa3a567f0000",
+       "count": 2
+      },
+      {
+       "descriptor": "4201-G-Colombia: Calle 131A, Bogota, Colombia",
+       "id": "faddece16d451000bf39c08374910000",
+       "count": 2
+      },
+      {
+       "descriptor": "5501-GOS-France: Paris",
+       "id": "faddece16d451000bf388d4fde740000",
+       "count": 4
+      },
+      {
+       "descriptor": "5603:Genpact Deutschland-Str. 35, Munich, 81379, Germany",
+       "id": "faddece16d451000bf3e7440b2230000",
+       "count": 2
+      },
+      {
+       "descriptor": "5603-G Deutschland: Baierbrunner Str 21, Munich DE",
+       "id": "faddece16d451000bf32f819699a0000",
+       "count": 3
+      },
+      {
+       "descriptor": "5706-Genpact services Hungary kft:Vaci Greens A Office Bldg",
+       "id": "faddece16d451000bf3b843e0fd00000",
+       "count": 31
+      },
+      {
+       "descriptor": "5904-G-Lux-Sarl-12F, Rue Guillaume Kroll",
+       "id": "faddece16d451000bf37f87f5a410000",
+       "count": 1
+      },
+      {
+       "descriptor": "6001-Genpact PL SP z.o.o.:O3 Business Park, Krakow",
+       "id": "faddece16d451000bf3353057afc0000",
+       "count": 31
+      },
+      {
+       "descriptor": "6003-GP:Business Garden Legnicka, Wroclaw, Poland",
+       "id": "faddece16d451000bf389a8f3fad0000",
+       "count": 2
+      },
+      {
+       "descriptor": "6003-GP: CZ Office Park, Lublin, Poland",
+       "id": "faddece16d451000bf365e93983c0000",
+       "count": 2
+      },
+      {
+       "descriptor": "6003-GP: Midpoint 71, ul. Powstancow, Wroclaw, Poland",
+       "id": "c49f960f54871001b062362015960000",
+       "count": 1
+      },
+      {
+       "descriptor": "6003-G-Poland: Lublin",
+       "id": "faddece16d451000bf34240620470000",
+       "count": 16
+      },
+      {
+       "descriptor": "6003-G-Poland: O3 Business Park, Krakow, Poland",
+       "id": "faddece16d451000bf3e7ade02c30000",
+       "count": 6
+      },
+      {
+       "descriptor": "6004-G-Poland Spolka: Chorzowska 6 street, Katowice, Poland",
+       "id": "faddece16d451000bf33f33a1da80000",
+       "count": 7
+      },
+      {
+       "descriptor": "6102-G-Romania: 159 Calea Plevnei, Bucharest",
+       "id": "faddece16d451000bf33bd06bdae0000",
+       "count": 1
+      },
+      {
+       "descriptor": "6102-G-Romania : Cluj-Napoca, 64 Teodor Mihail str.",
+       "id": "faddece16d451000bf379ebcd25f0000",
+       "count": 45
+      },
+      {
+       "descriptor": "6102-G-Romania: Hermes,Dimitrie Pompei Blvd, Bucharest",
+       "id": "faddece16d451000bf380a915cd60000",
+       "count": 143
+      },
+      {
+       "descriptor": "6102-G Romania: UBC 5, Lazar street, Iasi, Romania",
+       "id": "faddece16d451000bf37964ac15b0000",
+       "count": 89
+      },
+      {
+       "descriptor": "6205-GOS Spain: Calle Gobelas 35-37, Madrid, Spain",
+       "id": "faddece16d451000bf331f3bdf400000",
+       "count": 1
+      },
+      {
+       "descriptor": "6401-GOS-Switzerland: Grafenauweg 8, Zug",
+       "id": "faddece16d451000bf345303d4ec0000",
+       "count": 6
+      },
+      {
+       "descriptor": "6605-HS UK Ltd: Floor 24, 110 Bishopsgate, London, UK",
+       "id": "ef4462f71918100408d53ca203130000",
+       "count": 1
+      },
+      {
+       "descriptor": "6802-G-Slovakia: Starohajska 1, Trnava Slovakia",
+       "id": "faddece16d451000bf34d6e446690000",
+       "count": 1
+      },
+      {
+       "descriptor": "7001-Genpact Portugal: Alexandre Herculano, Lisbon",
+       "id": "faddece16d451000bf336214c5c70000",
+       "count": 4
+      },
+      {
+       "descriptor": "7201-G BULGARIA: Racho P Kazandhzhiyata St, Sofia",
+       "id": "faddece16d451000bf33a92ccef30000",
+       "count": 1
+      },
+      {
+       "descriptor": "7202-G BG Euro: Racho P Kazandhzhiyata St, Sofia",
+       "id": "faddece16d451000bf3e1aaf9e220000",
+       "count": 2
+      },
+      {
+       "descriptor": "8201-G-S.A: The Campus, Bryanston, ZA",
+       "id": "faddece16d451000bf3beff394980000",
+       "count": 13
+      },
+      {
+       "descriptor": "9103-G-Australia: 55 Clarence Street, Sydney, Australia",
+       "id": "faddece16d451000bf3fa656f5500000",
+       "count": 1
+      },
+      {
+       "descriptor": "9752-G (UK) Ltd: 5 Merchant Square, Paddington, London",
+       "id": "faddece16d451000bf3e3c5a92fc0000",
+       "count": 7
+      },
+      {
+       "descriptor": "9752-G (UK) Ltd: Floor 24, 110 Bishopsgate, London, UK",
+       "id": "b88be56794c510004b06b7483f760000",
+       "count": 8
+      },
+      {
+       "descriptor": "9772-G-USA, Inc: 521 Fifth Avenue, New York, US",
+       "id": "faddece16d451000bf3bff9775760000",
+       "count": 1
+      },
+      {
+       "descriptor": "Aguascalientes JP",
+       "id": "faddece16d451000bc2551f714f30000",
+       "count": 1
+      },
+      {
+       "descriptor": "Balanga City JP",
+       "id": "faddece16d451000bc24fa228f970000",
+       "count": 8
+      },
+      {
+       "descriptor": "Bogota JP",
+       "id": "faddece16d451000bc259f9851fa0000",
+       "count": 1
+      },
+      {
+       "descriptor": "Bucharest JP",
+       "id": "faddece16d451000bc25592f8df40000",
+       "count": 1
+      },
+      {
+       "descriptor": "Cebu City JP",
+       "id": "faddece16d451000bc25c7e45c790000",
+       "count": 4
+      },
+      {
+       "descriptor": "Dalian JP",
+       "id": "faddece16d451000bc255e9abde30000",
+       "count": 2
+      },
+      {
+       "descriptor": "Guatemala JP",
+       "id": "faddece16d451000bc253776cc3e0000",
+       "count": 1
+      },
+      {
+       "descriptor": "Gurugram JP",
+       "id": "faddece16d451000bc25bda932ea0000",
+       "count": 1
+      },
+      {
+       "descriptor": "Juarez JP",
+       "id": "faddece16d451000bc2582b592a10000",
+       "count": 1
+      },
+      {
+       "descriptor": "Muntinlupa City JP",
+       "id": "faddece16d451000bc25d5bd686a0000",
+       "count": 17
+      },
+      {
+       "descriptor": "Pristina",
+       "id": "faddece16d451000bf3934cce79a0000",
+       "count": 8
+      },
+      {
+       "descriptor": "Quezon City JP",
+       "id": "faddece16d451000bc25441cdb720000",
+       "count": 9
+      },
+      {
+       "descriptor": "San Jose JP",
+       "id": "faddece16d451000bc2574de1f620000",
+       "count": 2
+      },
+      {
+       "descriptor": "San Pedro Garza Garc\u00eda JP",
+       "id": "faddece16d451000bc252ca395860000",
+       "count": 1
+      },
+      {
+       "descriptor": "Santiago de Queretaro JP",
+       "id": "faddece16d451000bc24efea556a0000",
+       "count": 1
+      },
+      {
+       "descriptor": "Tagbilaran JP",
+       "id": "faddece16d451000bc260d0c74650000",
+       "count": 4
+      },
+      {
+       "descriptor": "Uberlandia JP",
+       "id": "faddece16d451000bc26100d460d0000",
+       "count": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "userAuthenticated": false
+}

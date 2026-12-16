@@ -1,0 +1,76 @@
+{
+ "hits": {
+  "total": {
+   "value": 3,
+   "relation": "eq"
+  },
+  "hits": [
+   {
+    "_index": "genesis-prod-1788036777996",
+    "_id": "ffa2ecf927647501e667be3221a81bacc34b2ba20b710f46a24c3dd4c7219fdf",
+    "_score": 0,
+    "_source": {
+     "language": "en",
+     "url": "https://careers.ibm.com/careers/JobDetail?jobId=143530",
+     "dcdate": "2026-12-16",
+     "title": "Quality Engineer-Test Management.SAP",
+     "description": "A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic...",
+     "entitled": "",
+     "field_keyword_05": "India",
+     "field_keyword_08": "Software Engineering",
+     "field_keyword_17": "Hybrid",
+     "field_keyword_18": "Professional",
+     "field_keyword_19": "Kolkata, IN"
+    },
+    "sort": [
+     1797379200000,
+     0
+    ]
+   },
+   {
+    "_index": "genesis-prod-1788036777996",
+    "_id": "e4535bd420852bc06e83ee850eb80f8c3e951a686771b231ab8df6e052fdf695",
+    "_score": 0,
+    "_source": {
+     "language": "en",
+     "url": "https://careers.ibm.com/careers/JobDetail?jobId=139530",
+     "dcdate": "2026-12-16",
+     "title": "Security Specialist-Infrastructure Security",
+     "description": "A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic...",
+     "entitled": "",
+     "field_keyword_05": "India",
+     "field_keyword_08": "Infrastructure & Technology",
+     "field_keyword_17": "Hybrid",
+     "field_keyword_18": "Professional",
+     "field_keyword_19": "Bangalore, IN"
+    },
+    "sort": [
+     1797379200000,
+     0
+    ]
+   },
+   {
+    "_index": "genesis-prod-1788036777996",
+    "_id": "3604a1aa9373bd8526159e240b6560ccb29b18ca9acdee24dfc9189104f18383",
+    "_score": 0,
+    "_source": {
+     "language": "en",
+     "url": "https://careers.ibm.com/careers/JobDetail?jobId=140187",
+     "dcdate": "2026-12-16",
+     "title": "Application Architect-AI Integration",
+     "description": "A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic...",
+     "entitled": "",
+     "field_keyword_05": "India",
+     "field_keyword_08": "Software Engineering",
+     "field_keyword_17": "Hybrid",
+     "field_keyword_18": "Professional",
+     "field_keyword_19": "Bangalore, IN"
+    },
+    "sort": [
+     1797379200000,
+     0
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "status": 200,
+ "data": {
+  "positions": [
+   {
+    "id": 1970393556917519,
+    "displayJobId": "200041777",
+    "name": "Applied Sciences INTERN",
+    "locations": [
+     "India, Multiple Locations, Multiple Locations"
+    ],
+    "standardizedLocations": [
+     "IN"
+    ],
+    "postedTs": 1797229910,
+    "solrScore": null,
+    "stars": 0,
+    "department": "Applied Sciences",
+    "creationTs": 1782731553,
+    "isHot": 0,
+    "workLocationOption": "onsite",
+    "locationFlexibility": null,
+    "atsJobId": "200041777",
+    "positionUrl": "/careers/job/1970393556917519"
+   },
+   {
+    "id": 1970393557113347,
+    "displayJobId": "200069558",
+    "name": "Software Engineering",
+    "locations": [
+     "India, Multiple Locations, Multiple Locations",
+     "India, Karnataka, Bangalore",
+     "India, Telangana, Hyderabad"
+    ],
+    "standardizedLocations": [
+     "IN",
+     "Bengaluru, KA, IN",
+     "Hyderabad, TS, IN"
+    ],
+    "postedTs": 1796725844,
+    "solrScore": null,
+    "stars": 0,
+    "department": "Software Engineering",
+    "creationTs": 1796191059,
+    "isHot": 0,
+    "workLocationOption": "onsite",
+    "locationFlexibility": null,
+    "atsJobId": "200069558",
+    "positionUrl": "/careers/job/1970393557113347"
+   },
+   {
+    "id": 1970393556957363,
+    "displayJobId": "200047138",
+    "name": "Design Verification Engineer- Senior / Principal",
+    "locations": [
+     "India, Multiple Locations, Multiple Locations"
+    ],
+    "standardizedLocations": [
+     "IN"
+    ],
+    "postedTs": 1792749607,
+    "solrScore": null,
+    "stars": 0,
+    "department": "Silicon Engineering",
+    "creationTs": 1785942130,
+    "isHot": 0,
+    "workLocationOption": "onsite",
+    "locationFlexibility": null,
+    "atsJobId": "200047138",
+    "positionUrl": "/careers/job/1970393556957363"
+   }
+  ],
+  "count": 3
+ }
+}
