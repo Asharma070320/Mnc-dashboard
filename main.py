@@ -275,9 +275,24 @@ def cmd_dashboard(args: argparse.Namespace) -> int:
 
     _db()  # make sure the schema is current before the dashboard opens it
     app = Path(__file__).resolve().parent / "dashboard" / "app.py"
+    # Headless mode skips Streamlit's first-run e-mail prompt (which otherwise blocks the terminal);
+    # the browser is opened here instead.
     command = [sys.executable, "-m", "streamlit", "run", str(app), "--server.port", str(args.port),
-               "--server.address", args.address, "--browser.gatherUsageStats", "false"]
-    return subprocess.call(command)
+               "--server.address", args.address, "--server.headless", "true",
+               "--browser.gatherUsageStats", "false"]
+    url = f"http://localhost:{args.port}"
+    print(f"Dashboard: {url}  (Ctrl+C to stop)")
+    process = subprocess.Popen(command)
+    if not args.no_browser:
+        import threading
+        import webbrowser
+
+        threading.Timer(3.0, webbrowser.open, args=(url,)).start()
+    try:
+        return process.wait()
+    except KeyboardInterrupt:
+        process.terminate()
+        return 0
 
 
 def cmd_notify(args: argparse.Namespace) -> int:
@@ -366,6 +381,7 @@ def build_parser() -> argparse.ArgumentParser:
     dash = sub.add_parser("dashboard", help="open the Streamlit dashboard")
     dash.add_argument("--port", type=int, default=8501)
     dash.add_argument("--address", default="localhost", help="localhost keeps it private to this computer")
+    dash.add_argument("--no-browser", action="store_true", help="don't open a browser tab")
     dash.set_defaults(func=cmd_dashboard)
 
     notify = sub.add_parser("notify", help="send pending watch-list alerts now")
