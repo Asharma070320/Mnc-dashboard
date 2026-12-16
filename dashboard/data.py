@@ -113,6 +113,21 @@ def find_jobs(db: Database, filters: JobFilters) -> list[JobRow]:
         return search_jobs(s, filters)
 
 
+def data_version(db: Database) -> tuple:
+    """Changes whenever jobs are added, changed, closed or re-checked (used as a cache key)."""
+    with db.session() as s:
+        return tuple(s.execute(select(func.count(Job.id), func.max(Job.last_checked_at),
+                                      func.max(Job.last_modified_at), func.max(Job.closed_at))).one())
+
+
+def resume_candidates(db: Database) -> tuple[list[JobRow], dict[int, list[str]]]:
+    """Active, non-duplicate jobs and the skills each one asks for (slow: cache the result)."""
+    from engine.resume_match import job_skills
+
+    jobs = find_jobs(db, JobFilters(include_duplicates=False, limit=None))
+    return jobs, {job.id: job_skills(job) for job in jobs}
+
+
 def job_history(db: Database, job_id: int) -> list[dict[str, Any]]:
     with db.session() as s:
         return [

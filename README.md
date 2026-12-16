@@ -160,9 +160,9 @@ logged or printed.
 .venv\Scripts\python -m pytest
 ```
 
-227 offline tests: recorded pages from every source, the database and migrations, classification,
-change detection, scheduling, dashboard pages (Streamlit AppTest), exports, notifications (fake
-Telegram/SMTP), the CLI, and an end-to-end test of four scheduled cycles. No live website is
+257 offline tests: recorded pages from every source, the database and migrations, classification,
+change detection, scheduling, dashboard pages (Streamlit AppTest), exports, resume reading and matching,
+notifications (fake Telegram/SMTP), the CLI, and an end-to-end test of four scheduled cycles. No live website is
 contacted. Developer tools:
 
 ```powershell
@@ -222,6 +222,7 @@ engine/
   india_filter.py, job_classifier.py, enrichment.py   India rules, experience level, category, skills
   change_detector.py, duplicate_detector.py           what changed; probable duplicates
   preferences.py      watch lists and matching
+  skills.py, resume.py, resume_match.py   skill vocabulary; reading a resume; ranking jobs against it
 database/
   models.py           companies, jobs, job_history, scrape_logs, user_preferences, notification_logs
   migrations/         versioned, idempotent schema upgrades (m0001-m0006)
@@ -278,11 +279,34 @@ tests/                offline tests and recorded fixtures
 |---|---|
 | Overview | Active, new (24 h), changed and closed counts; source health; charts by company, experience, city and category; last and next scrape cycle. |
 | Search | Text search (every word must appear in the title, skills or description) plus filters: company, category, experience, city, posted within, status. Click a row for the full description, skills and change history. Downloads the results as Excel/CSV. |
+| Jobs for my resume | Upload a resume (PDF, Word or text) to rank open jobs by match. See below. |
 | New jobs | Jobs first seen in the last 6 h to 30 days. Initial imports and probable duplicates are excluded by default. |
 | Changes & closed | Real changes to published values, filterable by kind (location, experience, …), and closed listings. |
 | My watch lists | Saved keywords, skills, categories, cities, companies and experience levels, with the jobs that match, alert switches, channel status and the recent alert log. |
 | Companies | All 25 companies with integration status and the reason when unavailable. Enable or disable scraping per company, and see recent scrape runs. |
 | Export | Pick filters, then download Excel or CSV. |
+
+**Jobs for my resume** (`engine/resume.py`, `engine/resume_match.py`, `engine/skills.py`):
+- **Privacy:** the resume is read in memory on this computer. It is never saved, logged or sent
+  anywhere, and is forgotten when the tab closes.
+- **What it reads:**
+  - skills, from a vocabulary of about 200 technologies and business skills shared with job matching;
+  - years of experience: a stated total ("6+ years of experience"), otherwise the dates in the
+    experience section, with education dates skipped and overlapping jobs counted once;
+  - past job titles and cities.
+- **Check and correct:** everything found is shown so you can fix it before matching. Experience
+  left blank is ignored, never assumed.
+- **Match score** = 60% skills + 25% experience fit + 15% similarity to your past titles.
+  - At least 3 shared skills are needed for full skill marks.
+  - Broad skills such as "Communication" count a third.
+  - A company's own platform (AWS at Amazon, Azure at Microsoft) counts only when the job title names
+    it, because it appears in all of that company's descriptions.
+  - Jobs that share only broad skills aren't shown.
+- **Alerts:** "Get alerts for jobs like these" saves a watch list from your key skills and experience
+  range.
+- **Limits:** scanned resumes (image-only PDFs) can't be read. Matching is by skills and keywords, not
+  meaning. Jobs without a published description (Tech Mahindra; IBM has only a snippet) match on title
+  alone.
 
 **Watch-list matching:**
 - Each criterion that is set must match. Keywords and skills are pooled: any one is enough.
